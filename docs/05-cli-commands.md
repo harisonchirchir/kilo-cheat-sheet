@@ -1,5 +1,7 @@
 # CLI Commands
 
+The Kilo Command Line Interface (CLI) allows developers to interact with Kilo Code directly from a terminal. It supports interactive coding sessions, non-interactive prompts, provider authentication, agent management, MCP servers, session operations, GitHub workflows, and remote connections.
+
 ## General Commands
 
 ### `kilo --version`
@@ -15,6 +17,14 @@ Show help information.
 
 ```bash
 kilo --help
+```
+
+### `Executable is available`
+
+Check whether the executable is available in your shell.
+
+```bash
+which kilo
 ```
 
 ### `kilo health check`
@@ -114,6 +124,8 @@ Generate code from a prompt.
 
 ```bash
 kilo generate "Create a function to calculate fibonacci numbers"
+kilo run "Explain the structure of this project"
+kilo run "Review the authentication implementation and identify security weakness.
 ```
 
 ### `kilo explain`
